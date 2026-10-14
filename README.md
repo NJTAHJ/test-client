@@ -1,6 +1,6 @@
 # 🌐 Cloud Browser in GitHub Codespaces
 
-Run a full, private Chromium browser inside GitHub Codespaces with Discord, Instagram, and TikTok pre-opened.
+Run a full, private firefox browser inside GitHub Codespaces with Discord, Instagram, and TikTok pre-opened.
 
 ### 🚀 1-Click Launch
 Click the badge below to start your own free cloud browser instance:
