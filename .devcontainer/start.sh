@@ -5,6 +5,7 @@ nohup bash -c 'while true; do touch /workspaces/test-client/.keepalive; sleep 24
 # Ensure Chromium can never spawn
 docker rm -f chromium 2>/dev/null
 
+docker exec -u 0 firefox rm -f /dev/shm/audio.lock 2>/dev/null
 # Start or run Firefox container with Los Angeles Time and speed optimizations
 if ! docker start firefox 2>/dev/null; then
   docker run -d \
