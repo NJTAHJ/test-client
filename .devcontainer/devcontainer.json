@@ -6,12 +6,12 @@
   },
   "portsAttributes": {
     "3000": {
-      "label": "🦊 Cloud Firefox (HTTP)",
+      "label": "Cloud Firefox (HTTP)",
       "onAutoForward": "openBrowser",
       "visibility": "public"
     },
     "3001": {
-      "label": "🔊 Cloud Firefox (HTTPS Audio)",
+      "label": "Cloud Firefox (HTTPS Audio)",
       "protocol": "https",
       "visibility": "public"
     }

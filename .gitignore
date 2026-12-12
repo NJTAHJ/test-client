@@ -1,4 +1,8 @@
 .chromium-data
+.firefox-data
+.keepalive
+.profile_restored
+downloads/
 *.tar.gz
 *.log
 .DS_Store
